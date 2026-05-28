@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming - TechNoticias</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        header p {
+            margin: 4px 0 0;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        nav {
+            background-color: #0055a5;
+            padding: 10px 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        nav a.active {
+            font-weight: bold;
+            border-bottom: 2px solid white;
+            padding-bottom: 2px;
+        }
+
+        .contenido {
+            max-width: 900px;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        .noticias {
+            flex: 2;
+        }
+
+        .noticias h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+        }
+
+        .noticia {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .noticia.destacada {
+            border-left: 4px solid #0055a5;
+        }
+
+        .noticia h3 {
+            font-size: px;
+            margin-bottom: 8px;
+            color: #003366;
+        }
+
+        .noticia p {
+            font-size: 23px;
+            color: #444;
+        }
+
+        .noticia span {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .noticia video {
+            width: 100%;
+            max-height: 250px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .sidebar {
+            flex: 1;
+        }
+
+        .sidebar h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .sidebar .dato {
+            background-color: white;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .sidebar .dato strong {
+            display: block;
+            font-size: 22px;
+            color: #003366;
+            margin-bottom: 3px;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TechNoticias</h1>
+        <p>Plataforma de Noticias Tecnológicas</p>
+    </header>
+
+    <nav>
+        <a href="trabajo final.html">Inicio</a>
+        <a href="h.html">Tecnología</a>
+        <a href="ia.html">IA</a>
+        <a href="gaming.html" class="active">Gaming</a>
+        <a href="denuncias.html">denuncias</a>
+    </nav>
+
+    <div class="contenido">
+
+        <div class="noticias">
+            <h2>Noticias de Gaming</h2>
+
+            <div class="noticia destacada">
+                <video autoplay muted loop>
+                    <source src="call-of-duty-warzone-3-solo-rebirth-gameplay-ps5no-commentary.mp4" type="video/mp4">
+                </video>
+                <h3>El gaming como motor esencial de la economía digital</h3>
+                <p>Según el Global Games Market Report, el mercado mundial de videojuegos superó los 180.000 millones de dólares en 2024, cifra que cuadruplica los ingresos de la industria cinematográfica y casi triplica los de la música. La industria sigue creciendo impulsada por el gaming móvil, los esports y los modelos free-to-play.</p>
+                <span>25 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>PlayStation 6 confirma su fecha de lanzamiento para diciembre</h3>
+                <p>Sony anunció oficialmente que la PlayStation 6 llegará a las tiendas el 5 de diciembre de 2026. La nueva consola promete gráficos en 8K, tiempos de carga de menos de un segundo y un nuevo DualSense con retroalimentación háptica mejorada. El precio de lanzamiento será de 599 dólares.</p>
+                <span>24 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>Los esports generan más de 2.000 millones de dólares en 2026</h3>
+                <p>Los deportes electrónicos consolidaron su posición como industria multimillonaria. Los torneos de League of Legends, Valorant y CS2 reunieron a más de 600 millones de espectadores en todo el mundo durante el primer trimestre del año, superando audiencias de deportes tradicionales en la franja de 18 a 34 años.</p>
+                <span>22 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>GTA VI rompe récords con más de 10 millones de ventas en su primer día</h3>
+                <p>Rockstar Games lanzó Grand Theft Auto VI y superó todas las expectativas. El título, ambientado de nuevo en Vice City, incorpora inteligencia artificial generativa para crear misiones dinámicas y personajes no jugables con diálogos en tiempo real. Es el lanzamiento más exitoso en la historia de los videojuegos.</p>
+                <span>20 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>La tecnología blockchain llega definitivamente al gaming</h3>
+                <p>Varios estudios grandes han integrado sistemas de activos digitales basados en blockchain, permitiendo a los jugadores poseer, vender y comerciar con ítems del juego fuera de las plataformas oficiales. Los analistas estiman que el mercado de activos gaming en cadena de bloques alcanzará los 65.000 millones de dólares en 2027.</p>
+                <span>18 de mayo de 2026</span>
+            </div>
+
+        </div>
+
+        <div class="sidebar">
+            <h2>Gaming en Cifras</h2>
+            <div class="dato">
+                <strong>3.200 M</strong> Jugadores activos en el mundo (2026)
+            </div>
+            <div class="dato">
+                <strong>$180 B</strong> Valor del mercado global de videojuegos
+            </div>
+            <div class="dato">
+                <strong>#1</strong> Entretenimiento digital más consumido globalmente
+            </div>
+
+            <h2 style="margin-top:20px;">Artículos Relacionados</h2>
+            <ul>
+                <li>Historia de los videojuegos</li>
+                <li>¿Qué son los esports?</li>
+                <li>Los mejores juegos del 2026</li>
+                <li>Gaming móvil vs consolas</li>
+                <li>El impacto social del gaming</li>
+                <li>Cómo empezar en el streaming</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>

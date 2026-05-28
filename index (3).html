@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnología - TechNoticias</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        header p {
+            margin: 4px 0 0;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        nav {
+            background-color: #0055a5;
+            padding: 10px 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        nav a.active {
+            font-weight: bold;
+            border-bottom: 2px solid white;
+            padding-bottom: 2px;
+        }
+
+        .contenido {
+            max-width: 900px;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        .noticias {
+            flex: 2;
+        }
+
+        .noticias h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+        }
+
+        .noticia {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .noticia.destacada {
+            border-left: 4px solid #0055a5;
+        }
+
+        .noticia h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+            color: #003366;
+        }
+
+        .noticia p {
+            font-size: 23px;
+            color: #444;
+        }
+
+        .noticia span {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .noticia img {
+            width: 100%;
+            max-height: 220px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .sidebar {
+            flex: 1;
+        }
+
+        .sidebar h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .sidebar .dato {
+            background-color: white;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .sidebar .dato strong {
+            display: block;
+            font-size: 20px;
+            color: #003366;
+            margin-bottom: 3px;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TechNoticias</h1>
+        <p>Plataforma de Noticias Tecnológicas</p>
+    </header>
+
+    <nav>
+        <a href="trabajo final.html">Inicio</a>
+        <a href="h.html" class="active">Tecnología</a>
+        <a href="ia.html">IA</a>
+        <a href="gaming.html">Gaming</a>
+        <a href="denuncias.html">denuncias</a>
+    </nav>
+
+    <div class="contenido">
+
+        <div class="noticias">
+            <h2>Noticias de Tecnología</h2>
+
+            <div class="noticia destacada">
+                <img src="3VZ5FDEFRRACXB2WUSEFEL6VSU.avif" alt="Tecnología y universidad">
+                <h3>¿Por qué hay cada vez más sobresalientes en la universidad? La culpa es de ChatGPT</h3>
+                <p>Una nueva investigación revela que al menos 1 de cada 10 trabajos universitarios está hecho con ayuda de inteligencia artificial. Las carreras donde los alumnos hacen más trampas son Económicas y Periodismo, según el estudio publicado por la Universidad Autónoma. Los expertos debaten si esto representa una crisis educativa o una nueva forma de aprender.</p>
+                <span>23 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>Samsung presenta el primer teléfono con pantalla enrollable del mercado</h3>
+                <p>El nuevo Galaxy Roll puede reducir su tamaño a la mitad enrollando la pantalla, revolucionando por completo el diseño de los dispositivos móviles. El dispositivo fue presentado en el Samsung Innovation Summit y llegará a las tiendas en septiembre de 2026 con un precio aproximado de 1.800 dólares.</p>
+                <span>22 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>La computación cuántica da su mayor salto: IBM logra 1.000 qubits estables</h3>
+                <p>IBM anunció que su nuevo procesador cuántico Condor Plus mantiene 1.000 qubits en estado estable durante más de 10 minutos, un hito sin precedentes. Este avance podría acelerar el desarrollo de medicamentos, la resolución de problemas logísticos complejos y el criptocifrado de próxima generación.</p>
+                <span>21 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>Starlink lanza cobertura de internet satelital en zonas rurales de América Latina</h3>
+                <p>SpaceX amplió su red Starlink para cubrir más de 40 países en América Latina, ofreciendo internet de alta velocidad en zonas donde la infraestructura tradicional no llega. El servicio promete velocidades de hasta 300 Mbps y latencias de 20 ms, cerrando la brecha digital en regiones históricamente desconectadas.</p>
+                <span>19 de mayo de 2026</span>
+            </div>
+
+            <div class="noticia">
+                <h3>Los automóviles autónomos nivel 4 obtienen permiso legal en Europa</h3>
+                <p>La Unión Europea aprobó la circulación de vehículos autónomos de nivel 4 en autopistas de Alemania, Francia y España. Los coches de Waymo, Tesla y Mercedes podrán circular sin conductor en determinadas rutas, marcando el inicio de una nueva era en la movilidad urbana y el transporte de mercancías.</p>
+                <span>17 de mayo de 2026</span>
+            </div>
+
+        </div>
+
+        <div class="sidebar">
+            <h2>Datos Tecnológicos</h2>
+            <div class="dato">
+                <strong>5.4 B</strong> Usuarios de internet en el mundo
+            </div>
+            <div class="dato">
+                <strong>73%</strong> De empresas ya usan IA en sus operaciones
+            </div>
+            <div class="dato">
+                <strong>2026</strong> Año del 5G masivo en América Latina
+            </div>
+
+            <h2 style="margin-top:20px;">Artículos Relacionados</h2>
+            <ul>
+                <li>¿Qué es la computación cuántica?</li>
+                <li>Cómo proteger tus contraseñas</li>
+                <li>Las mejores apps para estudiar</li>
+                <li>¿Qué es el Internet de las Cosas?</li>
+                <li>El futuro de los smartphones</li>
+                <li>Tecnología verde y sostenibilidad</li>
+            </ul>
+        </div>
+
+    </div>
+
+  
+
+</body>
+</html>
